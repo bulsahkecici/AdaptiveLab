@@ -1,0 +1,146 @@
+@import "@fontsource-variable/public-sans";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --page: #ffffff;
+  --soft: #f4f5f4;
+  --line: #dcdfde;
+  --ink: #15191b;
+  --muted: #59625f;
+  --accent: #00607c;
+  --nav: #10272e;
+  --bad: #b8282a;
+  --warn: #8a5a00;
+  --good: #1c7430;
+  /* Charts. Checked for contrast and colour blindness on both page colours. */
+  --series-1: #00789a;
+  --series-2: #d9571a;
+  --offer-none: #a3aaa8;
+  --offer-shipping: #257de0;
+  --offer-discount: #f47230;
+  --offer-loyalty: #00b894;
+  --offer-coupon: #f2a600;
+}
+
+:root.dark {
+  color-scheme: dark;
+  --page: #12181b;
+  --soft: #1b2327;
+  --line: #303b40;
+  --ink: #e9eeed;
+  --muted: #a0acad;
+  --accent: #55bdd6;
+  --nav: #0b1215;
+  --bad: #f07f7c;
+  --warn: #e2b04a;
+  --good: #6cc580;
+  --series-1: #2fa3bd;
+  --series-2: #ec7a3c;
+  --offer-none: #6c7776;
+  --offer-shipping: #338ced;
+  --offer-discount: #e76624;
+  --offer-loyalty: #00a888;
+  --offer-coupon: #d28e05;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 15px/1.55 "Public Sans Variable", "Helvetica Neue", Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  font-weight: 680;
+  letter-spacing: -0.012em;
+  line-height: 1.2;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th {
+  padding: 0 20px 8px 0;
+  border-bottom: 1px solid var(--ink);
+  color: var(--muted);
+  font-weight: 500;
+  text-align: left;
+  vertical-align: bottom;
+}
+
+td {
+  padding: 9px 20px 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+th:last-child, td:last-child {
+  padding-right: 0;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* Experiment names are free text, and one long word must not push the other columns away. */
+main {
+  overflow-wrap: break-word;
+}
+
+td.name {
+  min-width: 9rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+code, pre {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.92em;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-9 items-center justify-center rounded border border-transparent bg-[#0b4c60] px-3.5 text-sm font-semibold text-white disabled:cursor-not-allowed disabled:opacity-45;
+  }
+  .btn:hover:enabled {
+    @apply bg-[#083a4a];
+  }
+  .btn-quiet {
+    @apply border-line bg-page text-ink;
+  }
+  .btn-quiet:hover:enabled {
+    @apply border-muted bg-soft;
+  }
+  .btn-danger {
+    @apply border-bad bg-page text-bad;
+  }
+  .btn-danger:hover:enabled {
+    @apply bg-soft;
+  }
+  .control {
+    @apply h-9 w-full min-w-0 rounded border border-line bg-page px-2.5 text-sm text-ink;
+  }
+}
+
+@media (max-width: 640px) {
+  td, th {
+    padding-right: 12px;
+  }
+  .btn, .control {
+    min-height: 44px;
+    font-size: 16px;
+  }
+}

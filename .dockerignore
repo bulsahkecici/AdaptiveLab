@@ -1,0 +1,17 @@
+.venv
+frontend/node_modules
+frontend/dist
+.git
+mlruns
+artifacts
+data/raw
+data/processed
+**/__pycache__
+**/node_modules
+.env
+*.db
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.hypothesis
+.coverage

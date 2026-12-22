@@ -1,0 +1,156 @@
+{
+  "replications": 300,
+  "stable_rewards": 500,
+  "rewards_after_change": 1000,
+  "monitor": {
+    "warmup": 50,
+    "delta": 0.1,
+    "threshold": 30.0
+  },
+  "rows": [
+    {
+      "policy": "random",
+      "reward_type": "conversion",
+      "drop": 0.0,
+      "alarm_rate": 0.04,
+      "early_alarm_rate": 0.006666666666666667,
+      "median_delay": 366.5,
+      "rise_alarm_rate": 0.14
+    },
+    {
+      "policy": "random",
+      "reward_type": "conversion",
+      "drop": 0.3,
+      "alarm_rate": 0.51,
+      "early_alarm_rate": 0.006666666666666667,
+      "median_delay": 282.0,
+      "rise_alarm_rate": 0.14
+    },
+    {
+      "policy": "random",
+      "reward_type": "conversion",
+      "drop": 0.5,
+      "alarm_rate": 0.9666666666666667,
+      "early_alarm_rate": 0.006666666666666667,
+      "median_delay": 155.5,
+      "rise_alarm_rate": 0.14
+    },
+    {
+      "policy": "random",
+      "reward_type": "conversion",
+      "drop": 0.7,
+      "alarm_rate": 0.9966666666666667,
+      "early_alarm_rate": 0.006666666666666667,
+      "median_delay": 97.0,
+      "rise_alarm_rate": 0.14
+    },
+    {
+      "policy": "random",
+      "reward_type": "net_profit",
+      "drop": 0.0,
+      "alarm_rate": 0.04,
+      "early_alarm_rate": 0.0033333333333333335,
+      "median_delay": 392.0,
+      "rise_alarm_rate": 0.19666666666666666
+    },
+    {
+      "policy": "random",
+      "reward_type": "net_profit",
+      "drop": 0.3,
+      "alarm_rate": 0.35,
+      "early_alarm_rate": 0.0033333333333333335,
+      "median_delay": 282.0,
+      "rise_alarm_rate": 0.19666666666666666
+    },
+    {
+      "policy": "random",
+      "reward_type": "net_profit",
+      "drop": 0.5,
+      "alarm_rate": 0.8033333333333333,
+      "early_alarm_rate": 0.0033333333333333335,
+      "median_delay": 194.0,
+      "rise_alarm_rate": 0.19666666666666666
+    },
+    {
+      "policy": "random",
+      "reward_type": "net_profit",
+      "drop": 0.7,
+      "alarm_rate": 0.97,
+      "early_alarm_rate": 0.0033333333333333335,
+      "median_delay": 121.0,
+      "rise_alarm_rate": 0.19666666666666666
+    },
+    {
+      "policy": "linucb",
+      "reward_type": "conversion",
+      "drop": 0.0,
+      "alarm_rate": 0.023333333333333334,
+      "early_alarm_rate": 0.006666666666666667,
+      "median_delay": 453.0,
+      "rise_alarm_rate": 0.15666666666666668
+    },
+    {
+      "policy": "linucb",
+      "reward_type": "conversion",
+      "drop": 0.3,
+      "alarm_rate": 0.48,
+      "early_alarm_rate": 0.006666666666666667,
+      "median_delay": 289.0,
+      "rise_alarm_rate": 0.15666666666666668
+    },
+    {
+      "policy": "linucb",
+      "reward_type": "conversion",
+      "drop": 0.5,
+      "alarm_rate": 0.9533333333333334,
+      "early_alarm_rate": 0.006666666666666667,
+      "median_delay": 156.5,
+      "rise_alarm_rate": 0.15666666666666668
+    },
+    {
+      "policy": "linucb",
+      "reward_type": "conversion",
+      "drop": 0.7,
+      "alarm_rate": 0.9833333333333333,
+      "early_alarm_rate": 0.006666666666666667,
+      "median_delay": 94.0,
+      "rise_alarm_rate": 0.15666666666666668
+    },
+    {
+      "policy": "linucb",
+      "reward_type": "net_profit",
+      "drop": 0.0,
+      "alarm_rate": 0.02666666666666667,
+      "early_alarm_rate": 0.01,
+      "median_delay": 435.5,
+      "rise_alarm_rate": 0.21666666666666667
+    },
+    {
+      "policy": "linucb",
+      "reward_type": "net_profit",
+      "drop": 0.3,
+      "alarm_rate": 0.35333333333333333,
+      "early_alarm_rate": 0.01,
+      "median_delay": 290.5,
+      "rise_alarm_rate": 0.21666666666666667
+    },
+    {
+      "policy": "linucb",
+      "reward_type": "net_profit",
+      "drop": 0.5,
+      "alarm_rate": 0.8233333333333334,
+      "early_alarm_rate": 0.01,
+      "median_delay": 197.0,
+      "rise_alarm_rate": 0.21666666666666667
+    },
+    {
+      "policy": "linucb",
+      "reward_type": "net_profit",
+      "drop": 0.7,
+      "alarm_rate": 0.9733333333333334,
+      "early_alarm_rate": 0.01,
+      "median_delay": 120.0,
+      "rise_alarm_rate": 0.21666666666666667
+    }
+  ]
+}

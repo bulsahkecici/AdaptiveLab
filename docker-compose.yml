@@ -1,0 +1,33 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8020:8000"
+    environment:
+      DATABASE_URL: sqlite:///./artifacts/adaptivelab.db
+      # Taken from .env or the shell. Empty means an open API, for local use only.
+      ADAPTIVELAB_ENV: ${ADAPTIVELAB_ENV:-local}
+      ADMIN_API_KEY: ${ADMIN_API_KEY:-}
+      SERVING_API_KEY: ${SERVING_API_KEY:-}
+    volumes:
+      - ./artifacts:/app/artifacts
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  frontend:
+    image: node:22-alpine
+    working_dir: /app
+    environment:
+      API_PROXY_TARGET: http://api:8000
+    volumes:
+      - ./frontend:/app
+      # Keep the container's Linux packages apart from the ones installed on the host.
+      - /app/node_modules
+    command: sh -c "npm ci && npm run dev -- --host 0.0.0.0"
+    ports:
+      - "127.0.0.1:5176:5176"
+    depends_on:
+      api:
+        condition: service_healthy

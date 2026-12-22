@@ -1,0 +1,1851 @@
+{
+  "status": "completed",
+  "replications": 50,
+  "orders": 18402,
+  "median_order": 302.21999999999997,
+  "returning_share": 0.9123464840778176,
+  "baselines": [
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "random": [
+        0.23587493103772914,
+        0.2354472276080805,
+        0.23630263446737776
+      ],
+      "best_single_offer": [
+        0.25195601669052,
+        0.25148251886791145,
+        0.2524295145131285
+      ],
+      "best_offer_per_customer": [
+        0.2701201670367258,
+        0.26966923772822726,
+        0.27057109634522436
+      ],
+      "single_offer_share": 0.46958606602278935
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "random": [
+        0.23593502296219707,
+        0.2357429652052678,
+        0.23612708071912633
+      ],
+      "best_single_offer": [
+        0.2517161850739898,
+        0.2514878038545062,
+        0.2519445662934734
+      ],
+      "best_offer_per_customer": [
+        0.27015639498932825,
+        0.2699552430098284,
+        0.2703575469688281
+      ],
+      "single_offer_share": 0.46114931041576074
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "random": [
+        10.394511143508561,
+        10.344015256684584,
+        10.445007030332539
+      ],
+      "best_single_offer": [
+        11.459196492359476,
+        11.397648327986879,
+        11.520744656732074
+      ],
+      "best_offer_per_customer": [
+        11.929342226408318,
+        11.868591244779278,
+        11.990093208037358
+      ],
+      "single_offer_share": 0.6936824258467612
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "random": [
+        10.39469962797786,
+        10.366693298282197,
+        10.422705957673521
+      ],
+      "best_single_offer": [
+        11.460432910449812,
+        11.42622706983577,
+        11.494638751063855
+      ],
+      "best_offer_per_customer": [
+        11.928783857932745,
+        11.894691627810442,
+        11.962876088055047
+      ],
+      "single_offer_share": 0.6947032383634457
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "random": [
+        0.26465499688682864,
+        0.26355806536111737,
+        0.2657519284125399
+      ],
+      "best_single_offer": [
+        0.2878515140417343,
+        0.2862813393101936,
+        0.289421688773275
+      ],
+      "best_offer_per_customer": [
+        0.303693118794952,
+        0.3025767592205335,
+        0.30480947836937045
+      ],
+      "single_offer_share": 0.5942016680387162
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "random": [
+        0.2632580167015528,
+        0.26254307981367775,
+        0.26397295358942785
+      ],
+      "best_single_offer": [
+        0.286816575636987,
+        0.28587888389634425,
+        0.2877542673776297
+      ],
+      "best_offer_per_customer": [
+        0.30305022119162095,
+        0.3023529387300161,
+        0.3037475036532258
+      ],
+      "single_offer_share": 0.592039552403142
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "random": [
+        13.218089241420628,
+        13.011478630152693,
+        13.424699852688564
+      ],
+      "best_single_offer": [
+        15.398816187960108,
+        15.121166534944269,
+        15.676465840975947
+      ],
+      "best_offer_per_customer": [
+        15.938495553966925,
+        15.657995822597703,
+        16.218995285336145
+      ],
+      "single_offer_share": 0.8016181025908296
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "random": [
+        13.539670355436288,
+        13.342468675354214,
+        13.736872035518362
+      ],
+      "best_single_offer": [
+        15.820263131076015,
+        15.559466472966816,
+        16.08105978918521
+      ],
+      "best_offer_per_customer": [
+        16.38717316586304,
+        16.11822614415252,
+        16.65612018757356
+      ],
+      "single_offer_share": 0.8009097540795541
+    }
+  ],
+  "rows": [
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "explore_then_commit",
+      "per_customer": [
+        0.23880715334438968,
+        0.23421913043112247,
+        0.2433951762576569
+      ],
+      "gain_share": [
+        0.08562424001827482,
+        -0.04712402820812961,
+        0.21837250824467924
+      ],
+      "mean_regret": 31.31301369233617,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "epsilon_greedy",
+      "per_customer": [
+        0.2405701541770737,
+        0.23753135777075357,
+        0.24360895058339382
+      ],
+      "gain_share": [
+        0.13710587771922753,
+        0.046963823760465304,
+        0.22724793167798973
+      ],
+      "mean_regret": 29.550012859652202,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "ucb1",
+      "per_customer": [
+        0.2383827091584385,
+        0.2377742783901427,
+        0.23899113992673432
+      ],
+      "gain_share": [
+        0.07322998506369947,
+        0.058849945390739296,
+        0.08761002473665964
+      ],
+      "mean_regret": 31.737457878287337,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "kl_ucb",
+      "per_customer": [
+        0.23950570049256736,
+        0.23866325292092155,
+        0.24034814806421317
+      ],
+      "gain_share": [
+        0.10602261450160837,
+        0.08402047698953588,
+        0.12802475201368085
+      ],
+      "mean_regret": 30.614466544158503,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "thompson_bernoulli",
+      "per_customer": [
+        0.24221185419557423,
+        0.2414431513271751,
+        0.24298055706397337
+      ],
+      "gain_share": [
+        0.1850453931177677,
+        0.158836423036181,
+        0.21125436319935437
+      ],
+      "mean_regret": 27.908312841151652,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "linucb",
+      "per_customer": [
+        0.24325398978461307,
+        0.24188026647488364,
+        0.2446277130943425
+      ],
+      "gain_share": [
+        0.21547694245997057,
+        0.1769102167759886,
+        0.2540436681439525
+      ],
+      "mean_regret": 26.8661772521128,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "linucb_epsilon",
+      "per_customer": [
+        0.24220818389439508,
+        0.24098774830899192,
+        0.24342861947979824
+      ],
+      "gain_share": [
+        0.18493821613177064,
+        0.15254920740793004,
+        0.21732722485561123
+      ],
+      "mean_regret": 27.91198314233078,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "linear_thompson",
+      "per_customer": [
+        0.24343382158534255,
+        0.2419636065895647,
+        0.2449040365811204
+      ],
+      "gain_share": [
+        0.2207282364132302,
+        0.17860632459856768,
+        0.2628501482278927
+      ],
+      "mean_regret": 26.686345451383318,
+      "best": true,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "neural_epsilon_greedy",
+      "per_customer": [
+        0.24054081921326273,
+        0.23914427698294632,
+        0.24193736144357914
+      ],
+      "gain_share": [
+        0.13624926327475945,
+        0.09896571647235244,
+        0.17353281007716645
+      ],
+      "mean_regret": 29.57934782346316,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "neural_ucb",
+      "per_customer": [
+        0.2394318499137677,
+        0.23794743990989198,
+        0.24091625991764343
+      ],
+      "gain_share": [
+        0.10386609326163787,
+        0.06243359098936323,
+        0.1452985955339125
+      ],
+      "mean_regret": 30.688317122958143,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "neural_thompson",
+      "per_customer": [
+        0.23942870681306208,
+        0.23863132677047377,
+        0.2402260868556504
+      ],
+      "gain_share": [
+        0.10377431113154025,
+        0.08369209705723125,
+        0.12385652520584924
+      ],
+      "mean_regret": 30.691460223663825,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "explore_then_commit",
+      "per_customer": [
+        0.23915452295231188,
+        0.23418948041072563,
+        0.24411956549389813
+      ],
+      "gain_share": [
+        0.09407863564214575,
+        -0.05113141562402898,
+        0.23928868690832047
+      ],
+      "mean_regret": 155.00936018508202,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "epsilon_greedy",
+      "per_customer": [
+        0.245372911647006,
+        0.24392011006197575,
+        0.24682571323203625
+      ],
+      "gain_share": [
+        0.27578931310312316,
+        0.23355163484327784,
+        0.31802699136296847
+      ],
+      "mean_regret": 123.91741671161124,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "ucb1",
+      "per_customer": [
+        0.24024870894238495,
+        0.23980218110741588,
+        0.24069523677735402
+      ],
+      "gain_share": [
+        0.126052397220308,
+        0.11550683326234915,
+        0.13659796117826686
+      ],
+      "mean_regret": 149.5384302347166,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "kl_ucb",
+      "per_customer": [
+        0.24259413487108858,
+        0.24205917490458995,
+        0.2431290948375872
+      ],
+      "gain_share": [
+        0.1945892731481397,
+        0.18043857081785686,
+        0.20873997547842255
+      ],
+      "mean_regret": 137.81130059119832,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "thompson_bernoulli",
+      "per_customer": [
+        0.245673921050954,
+        0.2450820522534094,
+        0.24626578984849862
+      ],
+      "gain_share": [
+        0.28458526096019077,
+        0.2667248976060554,
+        0.30244562431432614
+      ],
+      "mean_regret": 122.41236969187148,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "linucb",
+      "per_customer": [
+        0.24997023441018776,
+        0.24893017161277464,
+        0.2510102972076009
+      ],
+      "gain_share": [
+        0.4101300040472766,
+        0.3798293915101913,
+        0.44043061658436194
+      ],
+      "mean_regret": 100.93080289570264,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "linucb_epsilon",
+      "per_customer": [
+        0.248538082835329,
+        0.24753879958176703,
+        0.24953736608889096
+      ],
+      "gain_share": [
+        0.36828037938221847,
+        0.3404758531465067,
+        0.39608490561793025
+      ],
+      "mean_regret": 108.09156076999643,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "linear_thompson",
+      "per_customer": [
+        0.25082211279613587,
+        0.24965643652215538,
+        0.2519877890701163
+      ],
+      "gain_share": [
+        0.4350231727160468,
+        0.4005000597508088,
+        0.46954628568128476
+      ],
+      "mean_regret": 96.67141096596205,
+      "best": true,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "neural_epsilon_greedy",
+      "per_customer": [
+        0.24299149389682195,
+        0.24216638629636986,
+        0.24381660149727405
+      ],
+      "gain_share": [
+        0.2062007019774211,
+        0.18285043801511883,
+        0.22955096593972338
+      ],
+      "mean_regret": 135.82450546253133,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "neural_ucb",
+      "per_customer": [
+        0.24192710438582432,
+        0.24110585847173316,
+        0.24274835029991548
+      ],
+      "gain_share": [
+        0.17509763836694386,
+        0.15202923329297693,
+        0.1981660434409108
+      ],
+      "mean_regret": 141.14645301751966,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "neural_thompson",
+      "per_customer": [
+        0.24207732095469775,
+        0.24147559810066824,
+        0.24267904380872726
+      ],
+      "gain_share": [
+        0.17948719261258675,
+        0.16234465272688775,
+        0.19662973249828575
+      ],
+      "mean_regret": 140.3953701731526,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "explore_then_commit",
+      "per_customer": [
+        10.624344798709888,
+        10.443475093964958,
+        10.805214503454819
+      ],
+      "gain_share": [
+        0.14974524412621412,
+        0.03386948586053162,
+        0.2656210023918966
+      ],
+      "mean_regret": 1304.9974276984321,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "epsilon_greedy",
+      "per_customer": [
+        10.550352556169829,
+        10.395243354192761,
+        10.705461758146896
+      ],
+      "gain_share": [
+        0.10153652372405507,
+        0.005609751956034151,
+        0.19746329549207597
+      ],
+      "mean_regret": 1378.9896702384897,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "ucb1",
+      "per_customer": [
+        10.195958639504841,
+        10.042419856752309,
+        10.349497422257373
+      ],
+      "gain_share": [
+        -0.1293644012138423,
+        -0.21481569453720462,
+        -0.04391310789047999
+      ],
+      "mean_regret": 1733.383586903478,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "kl_ucb",
+      "per_customer": [
+        10.45212111561948,
+        10.399626737685445,
+        10.504615493553516
+      ],
+      "gain_share": [
+        0.03753505695367949,
+        0.01697564439118351,
+        0.05809446951617546
+      ],
+      "mean_regret": 1477.221110788838,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "thompson_gaussian",
+      "per_customer": [
+        10.412737229304458,
+        10.243681393496015,
+        10.581793065112901
+      ],
+      "gain_share": [
+        0.011874978294980947,
+        -0.09307023560704188,
+        0.11682019219700378
+      ],
+      "mean_regret": 1516.604997103861,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "linucb",
+      "per_customer": [
+        10.703502214499332,
+        10.544261465664839,
+        10.862742963333826
+      ],
+      "gain_share": [
+        0.20131926857188223,
+        0.10944796187483634,
+        0.2931905752689281
+      ],
+      "mean_regret": 1225.8400119089886,
+      "best": true,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "linucb_epsilon",
+      "per_customer": [
+        10.687058597855891,
+        10.580727771303847,
+        10.793389424407936
+      ],
+      "gain_share": [
+        0.1906056357645692,
+        0.1255603391731462,
+        0.25565093235599223
+      ],
+      "mean_regret": 1242.2836285524272,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "linear_thompson",
+      "per_customer": [
+        10.54313525256014,
+        10.398994550673587,
+        10.687275954446692
+      ],
+      "gain_share": [
+        0.09683417980484393,
+        0.010551611646295408,
+        0.18311674796339245
+      ],
+      "mean_regret": 1386.2069738481794,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "neural_epsilon_greedy",
+      "per_customer": [
+        10.607419704972266,
+        10.495904998672696,
+        10.718934411271835
+      ],
+      "gain_share": [
+        0.13871791093874364,
+        0.07426942305693442,
+        0.20316639882055287
+      ],
+      "mean_regret": 1321.9225214360538,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "neural_ucb",
+      "per_customer": [
+        10.554599839142147,
+        10.423716079498504,
+        10.68548359878579
+      ],
+      "gain_share": [
+        0.10430378783516135,
+        0.02547216308653008,
+        0.18313541258379262
+      ],
+      "mean_regret": 1374.7423872661707,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "neural_thompson",
+      "per_customer": [
+        10.54436791024367,
+        10.416779801852858,
+        10.671956018634482
+      ],
+      "gain_share": [
+        0.0976373025049666,
+        0.02417053153670054,
+        0.17110407347323267
+      ],
+      "mean_regret": 1384.9743161646486,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "explore_then_commit",
+      "per_customer": [
+        10.64726369435184,
+        10.449814329037848,
+        10.844713059665834
+      ],
+      "gain_share": [
+        0.16463507116647044,
+        0.03854065720679442,
+        0.2907294851261465
+      ],
+      "mean_regret": 6407.600817904532,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "epsilon_greedy",
+      "per_customer": [
+        10.782308652444936,
+        10.651496845483548,
+        10.913120459406324
+      ],
+      "gain_share": [
+        0.2526647604470021,
+        0.17047217037248877,
+        0.33485735052151544
+      ],
+      "mean_regret": 5732.376027439067,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "ucb1",
+      "per_customer": [
+        10.196662525363838,
+        10.050257514825836,
+        10.34306753590184
+      ],
+      "gain_share": [
+        -0.12909141411345057,
+        -0.2186860187048475,
+        -0.03949680952205363
+      ],
+      "mean_regret": 8660.60666284455,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "kl_ucb",
+      "per_customer": [
+        10.512446125176096,
+        10.469181357025104,
+        10.555710893327088
+      ],
+      "gain_share": [
+        0.0767536064181418,
+        0.057061918182211735,
+        0.09644529465407187
+      ],
+      "mean_regret": 7081.688663783268,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "thompson_gaussian",
+      "per_customer": [
+        10.405482813872199,
+        10.245478643240215,
+        10.565486984504183
+      ],
+      "gain_share": [
+        0.007029070297305618,
+        -0.0994344979168462,
+        0.11349263851145745
+      ],
+      "mean_regret": 7616.505220302742,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "linucb",
+      "per_customer": [
+        10.86770147517104,
+        10.713904226456453,
+        11.021498723885628
+      ],
+      "gain_share": [
+        0.3083284724249422,
+        0.21406284095899153,
+        0.4025941038908929
+      ],
+      "mean_regret": 5305.4119138085225,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "linucb_epsilon",
+      "per_customer": [
+        10.992641620825541,
+        10.905389564343015,
+        11.079893677308068
+      ],
+      "gain_share": [
+        0.3897712923268013,
+        0.3377016385680062,
+        0.4418409460855964
+      ],
+      "mean_regret": 4680.711185536031,
+      "best": true,
+      "tied_with_best": true
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "linear_thompson",
+      "per_customer": [
+        10.679914498234558,
+        10.544816060782578,
+        10.815012935686537
+      ],
+      "gain_share": [
+        0.18591865080647418,
+        0.09711488457977116,
+        0.27472241703317724
+      ],
+      "mean_regret": 6244.346798490936,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "neural_epsilon_greedy",
+      "per_customer": [
+        10.740815936858262,
+        10.675016176134594,
+        10.806615697581929
+      ],
+      "gain_share": [
+        0.22561753919508284,
+        0.18383274095995278,
+        0.2674023374302129
+      ],
+      "mean_regret": 5939.839605372416,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "neural_ucb",
+      "per_customer": [
+        10.737980554885635,
+        10.647296595403883,
+        10.828664514367386
+      ],
+      "gain_share": [
+        0.22376928215856118,
+        0.16410329955257735,
+        0.283435264764545
+      ],
+      "mean_regret": 5954.016515235574,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "generated",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "neural_thompson",
+      "per_customer": [
+        10.694965887288136,
+        10.5924999791531,
+        10.797431795423172
+      ],
+      "gain_share": [
+        0.19572996935057863,
+        0.13097164961406033,
+        0.2604882890870969
+      ],
+      "mean_regret": 6169.089853223064,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "explore_then_commit",
+      "per_customer": [
+        0.2699561013353415,
+        0.2650244934373566,
+        0.27488770923332634
+      ],
+      "gain_share": [
+        0.13579301947437603,
+        0.011341526132362917,
+        0.26024451281638916
+      ],
+      "mean_regret": 33.73701745961053,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "epsilon_greedy",
+      "per_customer": [
+        0.27380628776105803,
+        0.27107181995179486,
+        0.2765407555703212
+      ],
+      "gain_share": [
+        0.23441934260482875,
+        0.17257126698554393,
+        0.29626741822411357
+      ],
+      "mean_regret": 29.886831033893937,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "ucb1",
+      "per_customer": [
+        0.2676991306831822,
+        0.2664556770165507,
+        0.26894258434981366
+      ],
+      "gain_share": [
+        0.07797848993652866,
+        0.060778334169415034,
+        0.09517864570364229
+      ],
+      "mean_regret": 35.99398811176981,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "kl_ucb",
+      "per_customer": [
+        0.2698889459213718,
+        0.26852760657542174,
+        0.27125028526732187
+      ],
+      "gain_share": [
+        0.1340727673032368,
+        0.11013740785930239,
+        0.15800812674717124
+      ],
+      "mean_regret": 33.80417287358017,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "thompson_bernoulli",
+      "per_customer": [
+        0.27265354496371086,
+        0.27049139869362177,
+        0.27481569123379995
+      ],
+      "gain_share": [
+        0.20489069878174299,
+        0.1625698411420299,
+        0.24721155642145606
+      ],
+      "mean_regret": 31.039573831241118,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "linucb",
+      "per_customer": [
+        0.2736148368311464,
+        0.27175877788156516,
+        0.27547089578072764
+      ],
+      "gain_share": [
+        0.2295151381873563,
+        0.1914370990805544,
+        0.2675931772941582
+      ],
+      "mean_regret": 30.078281963805583,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "linucb_epsilon",
+      "per_customer": [
+        0.27459956172789274,
+        0.27278754494420016,
+        0.2764115785115853
+      ],
+      "gain_share": [
+        0.25473983775317743,
+        0.21904495242318917,
+        0.2904347230831657
+      ],
+      "mean_regret": 29.093557067059272,
+      "best": true,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "linear_thompson",
+      "per_customer": [
+        0.2741205832818265,
+        0.2722474163555325,
+        0.27599375020812045
+      ],
+      "gain_share": [
+        0.2424703323913799,
+        0.20286123148532825,
+        0.28207943329743157
+      ],
+      "mean_regret": 29.572535513125498,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "neural_epsilon_greedy",
+      "per_customer": [
+        0.27296919272400244,
+        0.271116690639604,
+        0.2748216948084009
+      ],
+      "gain_share": [
+        0.21297632751753173,
+        0.1742423884712724,
+        0.25171026656379103
+      ],
+      "mean_regret": 30.72392607094957,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "neural_ucb",
+      "per_customer": [
+        0.26993925983995576,
+        0.2679650948218861,
+        0.27191342485802544
+      ],
+      "gain_share": [
+        0.13536160795756977,
+        0.09270079617848392,
+        0.1780224197366556
+      ],
+      "mean_regret": 33.75385895499618,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 1000,
+      "policy": "neural_thompson",
+      "per_customer": [
+        0.27000199764493793,
+        0.2684309653691208,
+        0.27157302992075505
+      ],
+      "gain_share": [
+        0.13696869871694992,
+        0.11268095536123977,
+        0.16125644207266007
+      ],
+      "mean_regret": 33.69112115001408,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "explore_then_commit",
+      "per_customer": [
+        0.26923366891594425,
+        0.26377577848365596,
+        0.27469155934823253
+      ],
+      "gain_share": [
+        0.15017142907684344,
+        0.015217460746032085,
+        0.2851253974076548
+      ],
+      "mean_regret": 169.0827613783832,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "epsilon_greedy",
+      "per_customer": [
+        0.27738576048033897,
+        0.27560979691907106,
+        0.2791617240416069
+      ],
+      "gain_share": [
+        0.35503797690606353,
+        0.3082601978785825,
+        0.40181575593354457
+      ],
+      "mean_regret": 128.32230355640988,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "ucb1",
+      "per_customer": [
+        0.269453247389952,
+        0.26867198170721474,
+        0.2702345130726893
+      ],
+      "gain_share": [
+        0.15568955698208395,
+        0.14492678423010072,
+        0.16645232973406718
+      ],
+      "mean_regret": 167.98486900834476,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "kl_ucb",
+      "per_customer": [
+        0.2727773750392605,
+        0.2717957689693602,
+        0.27375898110916075
+      ],
+      "gain_share": [
+        0.2392267143702395,
+        0.22518981811658312,
+        0.2532636106238959
+      ],
+      "mean_regret": 151.36423076180228,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "thompson_bernoulli",
+      "per_customer": [
+        0.27582173202044236,
+        0.2743119710247666,
+        0.2773314930161181
+      ],
+      "gain_share": [
+        0.315733080885865,
+        0.2826129926735321,
+        0.34885316909819786
+      ],
+      "mean_regret": 136.14244585589293,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "linucb",
+      "per_customer": [
+        0.2810711909675971,
+        0.2796775440699653,
+        0.28246483786522886
+      ],
+      "gain_share": [
+        0.4476548734687563,
+        0.4164495784465689,
+        0.47886016849094376
+      ],
+      "mean_regret": 109.8951511201191,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "linucb_epsilon",
+      "per_customer": [
+        0.2803640925714883,
+        0.2792522388059521,
+        0.2814759463370245
+      ],
+      "gain_share": [
+        0.42988510159584337,
+        0.4040588797954514,
+        0.4557113233962353
+      ],
+      "mean_regret": 113.43064310066316,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "linear_thompson",
+      "per_customer": [
+        0.2819447888534532,
+        0.2804322133719312,
+        0.2834573643349752
+      ],
+      "gain_share": [
+        0.4696088691583922,
+        0.43529137049013533,
+        0.503926367826649
+      ],
+      "mean_regret": 105.52716169083877,
+      "best": true,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "neural_epsilon_greedy",
+      "per_customer": [
+        0.27511172503424236,
+        0.2738377617946023,
+        0.27638568827388243
+      ],
+      "gain_share": [
+        0.29789021454310854,
+        0.27127227564712236,
+        0.3245081534390947
+      ],
+      "mean_regret": 139.69248078689253,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "neural_ucb",
+      "per_customer": [
+        0.2718082207565054,
+        0.2708149788085378,
+        0.27280146270447303
+      ],
+      "gain_share": [
+        0.21487133383340684,
+        0.19161757045961314,
+        0.23812509720720054
+      ],
+      "mean_regret": 156.21000217557767,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "conversion",
+      "horizon": 5000,
+      "policy": "neural_thompson",
+      "per_customer": [
+        0.27281466619890726,
+        0.2718545891095925,
+        0.27377474328822204
+      ],
+      "gain_share": [
+        0.24016386173678236,
+        0.2227464845090422,
+        0.25758123896452256
+      ],
+      "mean_regret": 151.17777496356828,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "explore_then_commit",
+      "per_customer": [
+        13.73833068848392,
+        13.29048078539211,
+        14.18618059157573
+      ],
+      "gain_share": [
+        0.19123667103108052,
+        0.03909760910477003,
+        0.343375732957391
+      ],
+      "mean_regret": 2200.164865483006,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "epsilon_greedy",
+      "per_customer": [
+        13.910830496261644,
+        13.512045589819673,
+        14.309615402703615
+      ],
+      "gain_share": [
+        0.25464624591045437,
+        0.1425030635123725,
+        0.3667894283085362
+      ],
+      "mean_regret": 2027.66505770528,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "ucb1",
+      "per_customer": [
+        12.952732048608446,
+        12.498617415381911,
+        13.406846681834981
+      ],
+      "gain_share": [
+        -0.0975432205065759,
+        -0.24774276765487718,
+        0.05265632664172537
+      ],
+      "mean_regret": 2985.7635053584813,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "kl_ucb",
+      "per_customer": [
+        13.45988508366338,
+        13.225886529309694,
+        13.693883638017066
+      ],
+      "gain_share": [
+        0.08888225303977959,
+        0.05155031413921385,
+        0.12621419194034533
+      ],
+      "mean_regret": 2478.6104703035435,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "thompson_gaussian",
+      "per_customer": [
+        13.028269767624687,
+        12.502397744779081,
+        13.554141790470293
+      ],
+      "gain_share": [
+        -0.0697761481145335,
+        -0.24114915378391882,
+        0.10159685755485182
+      ],
+      "mean_regret": 2910.225786342239,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "linucb",
+      "per_customer": [
+        13.44910928918028,
+        13.089832518697188,
+        13.808386059663372
+      ],
+      "gain_share": [
+        0.08492115559878127,
+        -0.024269337530138727,
+        0.19411164872770126
+      ],
+      "mean_regret": 2489.3862647866463,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "linucb_epsilon",
+      "per_customer": [
+        14.09741233622135,
+        13.8017925658409,
+        14.3930321066018
+      ],
+      "gain_share": [
+        0.32323226524852344,
+        0.25985932565850356,
+        0.3866052048385433
+      ],
+      "mean_regret": 1841.0832177455752,
+      "best": true,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "linear_thompson",
+      "per_customer": [
+        13.83778844824848,
+        13.453743015205198,
+        14.221833881291762
+      ],
+      "gain_share": [
+        0.227796562583261,
+        0.11732260053629795,
+        0.33827052463022406
+      ],
+      "mean_regret": 2100.707105718446,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "neural_epsilon_greedy",
+      "per_customer": [
+        13.925806227819814,
+        13.618950640140255,
+        14.232661815499373
+      ],
+      "gain_share": [
+        0.2601512072425546,
+        0.1809454237814717,
+        0.33935699070363745
+      ],
+      "mean_regret": 2012.6893261471114,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "neural_ucb",
+      "per_customer": [
+        13.611384472209359,
+        13.239932711772378,
+        13.98283623264634
+      ],
+      "gain_share": [
+        0.1445722387037853,
+        0.04050210728276486,
+        0.24864237012480572
+      ],
+      "mean_regret": 2327.111081757569,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 1000,
+      "policy": "neural_thompson",
+      "per_customer": [
+        13.723574254220148,
+        13.343085078988807,
+        14.10406342945149
+      ],
+      "gain_share": [
+        0.18581232166248948,
+        0.0683564391834604,
+        0.30326820414151856
+      ],
+      "mean_regret": 2214.921299746778,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "explore_then_commit",
+      "per_customer": [
+        14.134158123885614,
+        13.62251708093415,
+        14.645799166837078
+      ],
+      "gain_share": [
+        0.20877512965833817,
+        0.04316038576189049,
+        0.3743898735547858
+      ],
+      "mean_regret": 11265.07520988713,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "epsilon_greedy",
+      "per_customer": [
+        14.914594811308621,
+        14.591672297613108,
+        15.237517325004134
+      ],
+      "gain_share": [
+        0.48285271250224926,
+        0.41406612930706244,
+        0.5516392956974361
+      ],
+      "mean_regret": 7362.891772772089,
+      "best": true,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "ucb1",
+      "per_customer": [
+        13.26999718466259,
+        12.800614471586556,
+        13.739379897738623
+      ],
+      "gain_share": [
+        -0.09470514648351827,
+        -0.24802077465176545,
+        0.058610481684728905
+      ],
+      "mean_regret": 15585.879906002243,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "kl_ucb",
+      "per_customer": [
+        14.096521758588283,
+        13.86892320580995,
+        14.324120311366617
+      ],
+      "gain_share": [
+        0.1955578063392826,
+        0.17138334098484445,
+        0.21973227169372075
+      ],
+      "mean_regret": 11453.257036373776,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "thompson_gaussian",
+      "per_customer": [
+        13.28196890403101,
+        12.767015472909156,
+        13.796922335152862
+      ],
+      "gain_share": [
+        -0.09050085937111078,
+        -0.26510802242392745,
+        0.0841063036817059
+      ],
+      "mean_regret": 15526.021309160136,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "linucb",
+      "per_customer": [
+        14.131445794434317,
+        13.773730701814374,
+        14.48916088705426
+      ],
+      "gain_share": [
+        0.2078226005014358,
+        0.10982460877220322,
+        0.3058205922306684
+      ],
+      "mean_regret": 11278.636857143589,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "linucb_epsilon",
+      "per_customer": [
+        14.909685068399346,
+        14.617845958106345,
+        15.201524178692347
+      ],
+      "gain_share": [
+        0.48112848491192167,
+        0.42739025904018624,
+        0.5348667107836571
+      ],
+      "mean_regret": 7387.440487318451,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "linear_thompson",
+      "per_customer": [
+        14.665233767746,
+        14.298889357447198,
+        15.031578178044803
+      ],
+      "gain_share": [
+        0.3952808784554032,
+        0.3004611809618565,
+        0.49010057594894996
+      ],
+      "mean_regret": 8609.696990585186,
+      "best": false,
+      "tied_with_best": true
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "neural_epsilon_greedy",
+      "per_customer": [
+        14.61065073793647,
+        14.337574678816383,
+        14.883726797056559
+      ],
+      "gain_share": [
+        0.37611214239317303,
+        0.3230593910672876,
+        0.42916489371905847
+      ],
+      "mean_regret": 8882.612139632827,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "neural_ucb",
+      "per_customer": [
+        14.375225651265932,
+        14.04750209860252,
+        14.702949203929345
+      ],
+      "gain_share": [
+        0.2934344060241418,
+        0.21124306091747042,
+        0.37562575113081315
+      ],
+      "mean_regret": 10059.737572985523,
+      "best": false,
+      "tied_with_best": false
+    },
+    {
+      "customers": "real",
+      "reward": "net_profit",
+      "horizon": 5000,
+      "policy": "neural_thompson",
+      "per_customer": [
+        14.61573211238906,
+        14.279030392471265,
+        14.952433832306854
+      ],
+      "gain_share": [
+        0.37789664439049603,
+        0.28723944863518375,
+        0.4685538401458083
+      ],
+      "mean_regret": 8857.205267369882,
+      "best": false,
+      "tied_with_best": true
+    }
+  ]
+}

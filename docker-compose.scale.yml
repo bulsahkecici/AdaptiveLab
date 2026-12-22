@@ -1,0 +1,18 @@
+# Used together with docker-compose.yml, see `make docker-scale`.
+services:
+  api:
+    command: uvicorn app.main:app --app-dir backend --host 0.0.0.0 --port 8000 --workers 4
+    environment:
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      redis:
+        condition: service_healthy
+  redis:
+    # Holds a lock and a cache. The database stays the source of truth, so nothing is kept on disk.
+    image: redis:7-alpine
+    command: redis-server --save "" --appendonly no
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 2s
+      retries: 10

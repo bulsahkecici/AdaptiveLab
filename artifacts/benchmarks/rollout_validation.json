@@ -1,0 +1,127 @@
+{
+  "replications": 400,
+  "baseline_conversion": 0.24,
+  "max_customers": 30000,
+  "check_every": 100,
+  "guardrail_outcomes": 5000,
+  "conversion_limit": 0.02,
+  "rollout": [
+    {
+      "reward": "conversion",
+      "effect": 0.1,
+      "completed": 1.0,
+      "rolled_back": 0.0,
+      "undecided": 0.0,
+      "median_customers": 2700.0,
+      "median_exposed": 502.5
+    },
+    {
+      "reward": "conversion",
+      "effect": 0.0,
+      "completed": 0.9775,
+      "rolled_back": 0.0225,
+      "undecided": 0.0,
+      "median_customers": 3100.0,
+      "median_exposed": 713.0
+    },
+    {
+      "reward": "conversion",
+      "effect": -0.1,
+      "completed": 0.735,
+      "rolled_back": 0.265,
+      "undecided": 0.0,
+      "median_customers": 4530.0,
+      "median_exposed": 1381.0
+    },
+    {
+      "reward": "conversion",
+      "effect": -0.2,
+      "completed": 0.0525,
+      "rolled_back": 0.9475,
+      "undecided": 0.0,
+      "median_customers": 4163.0,
+      "median_exposed": 979.0
+    },
+    {
+      "reward": "conversion",
+      "effect": -0.5,
+      "completed": 0.0,
+      "rolled_back": 1.0,
+      "undecided": 0.0,
+      "median_customers": 1240.5,
+      "median_exposed": 125.0
+    },
+    {
+      "reward": "net_profit",
+      "effect": 0.1,
+      "completed": 0.9975,
+      "rolled_back": 0.0025,
+      "undecided": 0.0,
+      "median_customers": 2800.0,
+      "median_exposed": 578.5
+    },
+    {
+      "reward": "net_profit",
+      "effect": 0.0,
+      "completed": 0.975,
+      "rolled_back": 0.025,
+      "undecided": 0.0,
+      "median_customers": 3400.0,
+      "median_exposed": 881.5
+    },
+    {
+      "reward": "net_profit",
+      "effect": -0.1,
+      "completed": 0.7575,
+      "rolled_back": 0.2425,
+      "undecided": 0.0,
+      "median_customers": 5250.0,
+      "median_exposed": 1709.0
+    },
+    {
+      "reward": "net_profit",
+      "effect": -0.2,
+      "completed": 0.1175,
+      "rolled_back": 0.8825,
+      "undecided": 0.0,
+      "median_customers": 5660.5,
+      "median_exposed": 1672.0
+    },
+    {
+      "reward": "net_profit",
+      "effect": -0.5,
+      "completed": 0.0,
+      "rolled_back": 1.0,
+      "undecided": 0.0,
+      "median_customers": 1990.5,
+      "median_exposed": 199.0
+    }
+  ],
+  "guardrail": [
+    {
+      "rate_over_limit": 2.0,
+      "trip_rate": 0.0,
+      "median_outcomes": null
+    },
+    {
+      "rate_over_limit": 1.5,
+      "trip_rate": 0.0,
+      "median_outcomes": null
+    },
+    {
+      "rate_over_limit": 1.0,
+      "trip_rate": 0.0125,
+      "median_outcomes": 3663.0
+    },
+    {
+      "rate_over_limit": 0.5,
+      "trip_rate": 1.0,
+      "median_outcomes": 1379.5
+    },
+    {
+      "rate_over_limit": 0.25,
+      "trip_rate": 1.0,
+      "median_outcomes": 557.0
+    }
+  ]
+}

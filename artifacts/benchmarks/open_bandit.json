@@ -1,0 +1,225 @@
+{
+  "status": "completed",
+  "dataset": "Open Bandit Dataset, full release",
+  "campaigns": {
+    "all": {
+      "n_random": 1374327,
+      "random_clicks": 4768,
+      "n_bts": 12357200,
+      "bts_clicks": 61208,
+      "n_items": 80,
+      "true_bts_click_rate": {
+        "value": 0.0049531308379099906,
+        "low": 0.004913980817727333,
+        "high": 0.004992280858092648
+      },
+      "estimates": {
+        "dm": {
+          "value": 0.004965843265843114,
+          "low": 0.0049135158704428,
+          "high": 0.005018170661243429,
+          "relative_error": 0.0025665439394061567,
+          "interval_overlaps_truth": true
+        },
+        "ips": {
+          "value": 0.005239079966157049,
+          "low": 0.004693001416289765,
+          "high": 0.005785158516024333,
+          "relative_error": 0.057730986239749094,
+          "interval_overlaps_truth": true
+        },
+        "snips": {
+          "value": 0.005229711644848645,
+          "low": 0.004688459235201233,
+          "high": 0.005770964054496056,
+          "relative_error": 0.055839592368886304,
+          "interval_overlaps_truth": true
+        },
+        "dr": {
+          "value": 0.005230914792694693,
+          "low": 0.004688274943487005,
+          "high": 0.00577355464190238,
+          "relative_error": 0.05608249890324217,
+          "interval_overlaps_truth": true
+        },
+        "switch_dr": {
+          "value": 0.0049977541015010386,
+          "low": 0.004753523397434842,
+          "high": 0.005241984805567235,
+          "relative_error": 0.009009102535615052,
+          "interval_overlaps_truth": true
+        },
+        "assume_no_change": {
+          "value": 0.0034693344451502445,
+          "low": 0.0033264607874516935,
+          "high": 0.0036122081028487955,
+          "relative_error": -0.2995673729034472,
+          "interval_overlaps_truth": false
+        }
+      },
+      "mean_weight": 1.0017913647911414,
+      "max_weight": 66.25681982803407,
+      "ess_ratio": 0.1183469891223713,
+      "error_by_log_size": [
+        {
+          "n": 10000,
+          "relative_rmse": 0.46469301674435026
+        },
+        {
+          "n": 100000,
+          "relative_rmse": 0.13022935692702656
+        },
+        {
+          "n": 1374327,
+          "relative_rmse": 0.06991664523989202
+        }
+      ]
+    },
+    "men": {
+      "n_random": 452949,
+      "random_clicks": 2321,
+      "n_bts": 4077727,
+      "bts_clicks": 27495,
+      "n_items": 34,
+      "true_bts_click_rate": {
+        "value": 0.006738463073792873,
+        "low": 0.0066590477464844805,
+        "high": 0.006817878401101265
+      },
+      "estimates": {
+        "dm": {
+          "value": 0.006247400143924539,
+          "low": 0.006210403339215989,
+          "high": 0.006284396948633089,
+          "relative_error": -0.07287461910686552,
+          "interval_overlaps_truth": false
+        },
+        "ips": {
+          "value": 0.00666318773688409,
+          "low": 0.005673875272252606,
+          "high": 0.007652500201515575,
+          "relative_error": -0.01117099494119695,
+          "interval_overlaps_truth": true
+        },
+        "snips": {
+          "value": 0.006779053652122259,
+          "low": 0.005794465105874929,
+          "high": 0.007763642198369589,
+          "relative_error": 0.006023714589644401,
+          "interval_overlaps_truth": true
+        },
+        "dr": {
+          "value": 0.0068193070555445465,
+          "low": 0.005852062568722778,
+          "high": 0.007786551542366315,
+          "relative_error": 0.011997391818631575,
+          "interval_overlaps_truth": true
+        },
+        "switch_dr": {
+          "value": 0.006842123973115364,
+          "low": 0.0060891432730847865,
+          "high": 0.007595104673145941,
+          "relative_error": 0.015383463289373388,
+          "interval_overlaps_truth": true
+        },
+        "assume_no_change": {
+          "value": 0.005124197205424894,
+          "low": 0.0047414168062430186,
+          "high": 0.005506977604606769,
+          "relative_error": -0.239559948713848,
+          "interval_overlaps_truth": false
+        }
+      },
+      "mean_weight": 0.9829082463151925,
+      "max_weight": 21.622761151666726,
+      "ess_ratio": 0.1827883254262205,
+      "error_by_log_size": [
+        {
+          "n": 10000,
+          "relative_rmse": 0.2879565527221437
+        },
+        {
+          "n": 100000,
+          "relative_rmse": 0.09127767960890355
+        },
+        {
+          "n": 452949,
+          "relative_rmse": 0.04331752557001704
+        }
+      ]
+    },
+    "women": {
+      "n_random": 864585,
+      "random_clicks": 4163,
+      "n_bts": 7765497,
+      "bts_clicks": 49539,
+      "n_items": 46,
+      "true_bts_click_rate": {
+        "value": 0.006380679593935224,
+        "low": 0.006324652727939366,
+        "high": 0.006436706459931082
+      },
+      "estimates": {
+        "dm": {
+          "value": 0.0063784520009047,
+          "low": 0.006332847002004549,
+          "high": 0.00642405699980485,
+          "relative_error": -0.00034911532505750294,
+          "interval_overlaps_truth": true
+        },
+        "ips": {
+          "value": 0.007120055236411788,
+          "low": 0.006344269825564184,
+          "high": 0.007895840647259391,
+          "relative_error": 0.11587725595551504,
+          "interval_overlaps_truth": true
+        },
+        "snips": {
+          "value": 0.0071319037184771365,
+          "low": 0.006349101240377378,
+          "high": 0.007914706196576894,
+          "relative_error": 0.11773418700665425,
+          "interval_overlaps_truth": true
+        },
+        "dr": {
+          "value": 0.0071349096357129615,
+          "low": 0.006354365683466364,
+          "high": 0.007915453587959559,
+          "relative_error": 0.11820528372786904,
+          "interval_overlaps_truth": true
+        },
+        "switch_dr": {
+          "value": 0.007029854842839626,
+          "low": 0.006411726674477961,
+          "high": 0.0076479830112012905,
+          "relative_error": 0.10174076904307129,
+          "interval_overlaps_truth": true
+        },
+        "assume_no_change": {
+          "value": 0.004815026862598819,
+          "low": 0.004559254297894299,
+          "high": 0.0050707994273033385,
+          "relative_error": -0.24537397753439047,
+          "interval_overlaps_truth": false
+        }
+      },
+      "mean_weight": 0.998338664887658,
+      "max_weight": 38.58426613155298,
+      "ess_ratio": 0.16684817360180548,
+      "error_by_log_size": [
+        {
+          "n": 10000,
+          "relative_rmse": 0.32147535184821413
+        },
+        {
+          "n": 100000,
+          "relative_rmse": 0.15566852517114424
+        },
+        {
+          "n": 864585,
+          "relative_rmse": 0.12176452827768185
+        }
+      ]
+    }
+  }
+}
